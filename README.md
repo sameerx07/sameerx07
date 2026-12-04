@@ -4,12 +4,11 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=600&color=22D3EE&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer+%E2%9A%A1;AI+%26+RAG+Chatbot+Builder+%F0%9F%A4%96;Azure+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps+%E2%98%B8%EF%B8%8F;Automation+Architect+%E2%9A%99%EF%B8%8F;Shipping+faster+with+Claude+Code+%F0%9F%A7%A0" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=600&color=22D3EE&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer+%E2%9A%A1;AI+%26+RAG+Chatbot+Builder+%F0%9F%A4%96;Azure+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps+%E2%98%B8%EF%B8%8F;Automation+Architect+%E2%9A%99%EF%B8%8F;AI-Powered+Engineering+Workflow+%F0%9F%A7%A0" alt="typing" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-2%2B%20Years-7c3aed?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://komarev.com/ghpvc/?username=sameerx07&label=Profile%20Views&color=0e7490&style=for-the-badge" />
 </p>
 
@@ -24,12 +23,12 @@
 
 With **2+ years** of hands-on engineering, I take ideas from a blank screen to production: polished interfaces, solid APIs, cloud infrastructure that deploys itself, and AI that actually understands your data.
 
-- ⚡ **Full-stack:** React, Next.js and Flutter on the front; Node.js, .NET and Python behind them
+- ⚡ **Full-stack:** React, Next.js and Flutter on the front; Node.js, C# / .NET and Python behind them
 - 🤖 **AI that works:** RAG chatbots, AI agents and LLM features grounded in real business data
 - ☸️ **Cloud-native:** Azure, Kubernetes, Helm and Argo CD with GitOps, zero-click deployments
 - ⚙️ **Automation-first:** if a task repeats, I automate it
 - 🔐 **Secure by design:** SSO, JWT, role-based access and multi-tenant data isolation
-- 🧠 **AI-powered workflow:** I build and ship faster with **Claude Code**
+- 🧠 **AI-powered workflow:** I build and ship faster with modern AI coding tools
 
 > 💬 *"Build it clean. Ship it secure. Make it smart."*
 
@@ -47,7 +46,14 @@ With **2+ years** of hands-on engineering, I take ideas from a blank screen to p
 
 <h3 align="center">⚙️ Backend & Data</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,cs,python,fastapi,graphql,postgres,mongodb,redis,prisma,kafka,rabbitmq&perline=14" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,nestjs,python,fastapi,graphql,postgres,mongodb,redis,prisma,kafka,rabbitmq&perline=14" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square" />
+  <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square" />
+  <img src="https://img.shields.io/badge/REST%20APIs-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/Microservices-0e7490?style=flat-square" />
 </p>
 
 <h3 align="center">☁️ Azure, DevOps & GitOps</h3>
@@ -73,12 +79,10 @@ With **2+ years** of hands-on engineering, I take ideas from a blank screen to p
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=3" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </p>
 <p align="center">
@@ -88,6 +92,16 @@ With **2+ years** of hands-on engineering, I take ideas from a blank screen to p
   <img src="https://img.shields.io/badge/Tool%20Calling-7c3aed?style=flat-square" />
   <img src="https://img.shields.io/badge/Azure%20OpenAI-7c3aed?style=flat-square" />
   <img src="https://img.shields.io/badge/Prompt%20Engineering-7c3aed?style=flat-square" />
+</p>
+
+<h3 align="center">🧠 AI Coding Tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5Db2RleDwvdGl0bGU%2BPHBhdGggY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNOC4wODYuNDU3YTYuMTA1IDYuMTA1IDAgMDEzLjA0Ni0uNDE1YzEuMzMzLjE1MyAyLjUyMS43MiAzLjU2NCAxLjdhLjExNy4xMTcgMCAwMC4xMDcuMDI5YzEuNDA4LS4zNDYgMi43NjItLjIyNCA0LjA2MS4zNjZsLjA2My4wMy4xNTQuMDc2YzEuMzU3LjcwMyAyLjMzIDEuNzcgMi45MTggMy4xOTguMjc4LjY3OS40MTggMS4zODguNDIxIDIuMTI2YTUuNjU1IDUuNjU1IDAgMDEtLjE4IDEuNjMxLjE2Ny4xNjcgMCAwMC4wNC4xNTUgNS45ODIgNS45ODIgMCAwMTEuNTc4IDIuODkxYy4zODUgMS45MDEtLjAxIDMuNjE1LTEuMTgzIDUuMTRsLS4xODIuMjJhNi4wNjMgNi4wNjMgMCAwMS0yLjkzNCAxLjg1MS4xNjIuMTYyIDAgMDAtLjEwOC4xMDJjLS4yNTUuNzM2LS41MTEgMS4zNjQtLjk4NyAxLjk5Mi0xLjE5OSAxLjU4Mi0yLjk2MiAyLjQ2Mi00Ljk0OCAyLjQ1MS0xLjU4My0uMDA4LTIuOTg2LS41ODctNC4yMS0xLjczNmEuMTQ1LjE0NSAwIDAwLS4xNC0uMDMyYy0uNTE4LjE2Ny0xLjA0LjE5MS0xLjYwNC4xODVhNS45MjQgNS45MjQgMCAwMS0yLjU5NS0uNjIyIDYuMDU4IDYuMDU4IDAgMDEtMi4xNDYtMS43ODFjLS4yMDMtLjI2OS0uNDA0LS41MjItLjU1MS0uODIxYTcuNzQgNy43NCAwIDAxLS40OTUtMS4yODMgNi4xMSA2LjExIDAgMDEtLjAxNy0zLjA2NC4xNjYuMTY2IDAgMDAuMDA4LS4wNzQuMTE1LjExNSAwIDAwLS4wMzctLjA2NCA1Ljk1OCA1Ljk1OCAwIDAxLTEuMzgtMi4yMDIgNS4xOTYgNS4xOTYgMCAwMS0uMzMzLTEuNTg5IDYuOTE1IDYuOTE1IDAgMDEuMTg4LTIuMTMyYy40NS0xLjQ4NCAxLjMwOS0yLjY0OCAyLjU3Ny0zLjQ5My4yODItLjE4OC41NS0uMzM0LjgwMi0uNDM4LjI4Ni0uMTIuNTczLS4yMi44NjEtLjMwNGEuMTI5LjEyOSAwIDAwLjA4Ny0uMDg3QTYuMDE2IDYuMDE2IDAgMDE1LjYzNSAyLjMxQzYuMzE1IDEuNDY0IDcuMTMyLjg0NiA4LjA4Ni40NTd6bS0uODA0IDcuODVhLjg0OC44NDggMCAwMC0xLjQ3My44NDJsMS42OTQgMi45NjUtMS42ODggMi44NDhhLjg0OS44NDkgMCAwMDEuNDYuODY0bDEuOTQtMy4yNzJhLjg0OS44NDkgMCAwMC4wMDctLjg1NGwtMS45NC0zLjM5M3ptNS40NDYgNi4yNGEuODQ5Ljg0OSAwIDAwMCAxLjY5NWg0Ljg0OGEuODQ5Ljg0OSAwIDAwMC0xLjY5NmgtNC44NDh6Ij48L3BhdGg%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kiro-7C3AED?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0aXRsZT5LaXJvPC90aXRsZT48cGF0aCBkPSJNNC41OTQgNi42NzdDNi42Ny0yLjIyNiAxOC43NDYtMi4yMTEgMjEuMTYgNi42MzJjLjM1MyAxLjI5NyAxLjcyNSA3LjU4Mi0xLjY3MyAxMy43NDctMS41NDUgMi43OTctNS44NDEgNS40OS02Ljk5IDEuODgzQzguNiAyNS40NzcgMy4zMTUgMjQuMSA1Ljc4OSAxOC42MDlsLS4zMTguMTQzYy0zLjU3IDEuMzA1LTMuODYzLTEuMjA4LTMuMTczLTIuNTEzLjQ1LS44NC43MjctMS4zMzUuOTM3LTEuODk3LjM1My0uOTc1LjQ1OC0xLjU2OC41OTMtMi40OTguMjctMS44MzcuMjc3LTMuNjA3Ljc2NS01LjE2N3ptOC4zNy4wMWEuOTIuOTIgMCAwMC0uODEuNDI4Yy0uMjE3LjMyMy0uMzMuODI1LS4zMyAxLjQ2MiAwIC43MDUuMTUgMS44OSAxLjE0IDEuODloLjAwOGMuNzU3IDAgMS4yMTQtLjcwNSAxLjIxNC0xLjg5IDAtLjYyMi0uMTI3LTEuMTI1LS4zNjctMS40NTVhMS4wMTQgMS4wMTQgMCAwMC0uODU1LS40MzV6bTQuMDggMGEuOTIuOTIgMCAwMC0uODEuNDI4Yy0uMjE3LjMyMy0uMzMuODI1LS4zMyAxLjQ2MiAwIC43MDUuMTUgMS44OSAxLjE0IDEuODloLjAwOGMuNzU3IDAgMS4yMTUtLjcwNSAxLjIxNS0xLjg5IDAtLjYyMi0uMTI4LTEuMTI1LS4zNjgtMS40NTVhMS4wMTQgMS4wMTQgMCAwMC0uODU1LS40MzV6Ij48L3BhdGg%2BPC9zdmc%2B" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -111,7 +125,7 @@ Every system I build follows one blueprint:
 flowchart LR
     U([👤 Users]) --> FE[🎨 Web & Mobile<br/>React • Next.js • Flutter]
     FE --> GW[🛡️ Gateway<br/>SSO • JWT • RBAC]
-    GW --> API[⚙️ Services<br/>Node.js • .NET • Python]
+    GW --> API[⚙️ Services<br/>C# .NET • Node.js • Python]
     API --> DB[(🐘 PostgreSQL<br/>Row-Level Security)]
     API --> CACHE[(⚡ Redis)]
     API --> BUS[[📨 Service Bus]]
