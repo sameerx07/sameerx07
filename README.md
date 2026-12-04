@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=06b6d4&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=sameerx07&label=Profile%20views&color=06b6d4&style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open%20to-Collaborate-7c3aed?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-22d3ee?style=for-the-badge" />
 </p>
