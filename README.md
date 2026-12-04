@@ -1,195 +1,180 @@
-<!-- ================= HEADER ================= -->
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:06b6d4,100:7c3aed&height=220&section=header&text=Muhammad%20Sameer&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,40:0e7490,75:7c3aed,100:db2777&height=240&section=header&text=Muhammad%20Sameer&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=I%20turn%20ideas%20into%20intelligent%2C%20cloud-native%20products&descAlignY=60&descSize=19" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://sameerdev.online/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=700&color=22D3EE&center=true&vCenter=true&width=720&lines=I+build+products+end-to-end+%F0%9F%9A%80;Frontend+%E2%86%92+API+%E2%86%92+Cloud+%E2%86%92+AI;RAG+chatbots+that+answer+from+your+data+%F0%9F%A4%96;GitOps+on+Azure+with+AKS%2C+Helm+%26+Argo+CD+%E2%98%B8%EF%B8%8F;Automation+that+removes+manual+work+%E2%9A%99%EF%B8%8F" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2600&pause=600&color=22D3EE&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer+%E2%9A%A1;AI+%26+RAG+Chatbot+Builder+%F0%9F%A4%96;Azure+%E2%80%A2+Kubernetes+%E2%80%A2+GitOps+%E2%98%B8%EF%B8%8F;Automation+Architect+%E2%9A%99%EF%B8%8F;Shipping+faster+with+Claude+Code+%F0%9F%A7%A0" alt="typing" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sameerx07&label=Profile%20views&color=06b6d4&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborate-7c3aed?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-22d3ee?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Experience-2%2B%20Years-7c3aed?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://komarev.com/ghpvc/?username=sameerx07&label=Profile%20Views&color=0e7490&style=for-the-badge" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 🧑‍💻 About me
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32"> Hey, I'm Sameer
 
-I'm a **full-stack engineer** who takes an idea all the way to production: the interface people use, the API behind it, the cloud it runs on, and the AI that makes it smart.
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding"/>
 
-```yaml
-name: Muhammad Sameer
-role: Full-Stack • Cloud & DevOps • AI Engineer
-builds:
-  - Web and mobile apps (React, Next.js, Flutter)
-  - APIs and microservices (Node.js, .NET, Python)
-  - AI assistants and RAG chatbots over company data
-  - GitOps platforms on Azure (AKS, Helm, Argo CD)
-  - Workflow automation that removes manual work
-believes_in:
-  - Clean, tested, maintainable code
-  - Secure by default (auth, roles, tenant isolation)
-  - Shipping small, shipping often
-currently: building AI-powered, realtime products
-ask_me_about: [RAG, Kubernetes, Azure, auth & RBAC, system design]
-```
+**I don't just write code. I ship products that think, scale and run themselves.**
 
----
+With **2+ years** of hands-on engineering, I take ideas from a blank screen to production: polished interfaces, solid APIs, cloud infrastructure that deploys itself, and AI that actually understands your data.
 
-## 🛠️ Tech stack
+- ⚡ **Full-stack:** React, Next.js and Flutter on the front; Node.js, .NET and Python behind them
+- 🤖 **AI that works:** RAG chatbots, AI agents and LLM features grounded in real business data
+- ☸️ **Cloud-native:** Azure, Kubernetes, Helm and Argo CD with GitOps, zero-click deployments
+- ⚙️ **Automation-first:** if a task repeats, I automate it
+- 🔐 **Secure by design:** SSO, JWT, role-based access and multi-tenant data isolation
+- 🧠 **AI-powered workflow:** I build and ship faster with **Claude Code**
 
-### 🎨 Frontend & mobile
-<p align="left">
+> 💬 *"Build it clean. Ship it secure. Make it smart."*
+
+<br clear="right"/>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<!-- ═══════════════════════ SKILLS ═══════════════════════ -->
+## 🧰 Tech Arsenal
+
+<h3 align="center">🎨 Frontend & Mobile</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,redux,html,css,flutter,dart,figma&perline=11" />
 </p>
 
-### ⚙️ Backend & data
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,cs,python,fastapi,graphql,postgres,mongodb,redis,prisma&perline=12" />
+<h3 align="center">⚙️ Backend & Data</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,dotnet,cs,python,fastapi,graphql,postgres,mongodb,redis,prisma,kafka,rabbitmq&perline=14" />
 </p>
 
-### 🤖 AI, chatbots & RAG
-<p align="left">
+<h3 align="center">☁️ Azure, DevOps & GitOps</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,terraform,githubactions,linux,bash,nginx,prometheus,grafana&perline=10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" height="48" alt="Helm" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="48" alt="Argo CD" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="48" alt="Azure DevOps" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/AKS-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/App%20Service-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure%20Functions-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/Key%20Vault-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/Entra%20ID-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/Service%20Bus-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/ACR-0e7490?style=flat-square" />
+  <img src="https://img.shields.io/badge/App%20Insights-0e7490?style=flat-square" />
+</p>
+
+<h3 align="center">🤖 AI, RAG & Automation</h3>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&perline=3" />
-  <img src="https://img.shields.io/badge/LLMs-OpenAI%20%7C%20Claude%20%7C%20Azure%20OpenAI-111827?style=for-the-badge" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/RAG-Vector%20Search-7c3aed?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embeddings-pgvector%20%7C%20AI%20Search-0ea5e9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Agents-Tool%20Calling-22c55e?style=for-the-badge" />
-</p>
-
-### ☁️ Azure cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=azure&perline=1" />
-  <img src="https://img.shields.io/badge/AKS-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/App%20Service-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Functions-0062AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Key%20Vault-0062AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Entra%20ID-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Service%20Bus-0062AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ACR-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Azure%20OpenAI-0062AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI%20Search-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Azure%20DevOps-0062AD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/App%20Insights-0078D4?style=for-the-badge" />
-</p>
-
-### 🚢 DevOps, GitOps & observability
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,githubactions,linux,bash,nginx,prometheus,grafana,git,github&perline=11" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kustomize-326CE5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Pipelines-22c55e?style=for-the-badge" />
-</p>
-
-### ⚡ Automation
-<p align="left">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Webhooks-Event%20Driven-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/RAG%20Pipelines-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vector%20Search-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20Agents-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tool%20Calling-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure%20OpenAI-7c3aed?style=flat-square" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-7c3aed?style=flat-square" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-## 🏗️ How I design systems
+<!-- ═══════════════════════ HIGH-LEVEL DESIGN ═══════════════════════ -->
+## 🏗️ How I Architect Products
 
-A high-level view of the platforms I build, from the user's screen to the cloud:
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="230" alt="developer"/>
+
+Every system I build follows one blueprint:
+
+**🎨 Experience:** fast, realtime UI on web and mobile<br>
+**🛡️ Security:** SSO, JWT, RBAC and tenant isolation in the database<br>
+**🤖 Intelligence:** RAG over private data, with grounded answers<br>
+**☸️ Delivery:** Git is the source of truth; Helm and Argo CD deploy it<br>
+**📈 Operations:** metrics, logs and alerts from day one
+
+<br clear="right"/>
 
 ```mermaid
 flowchart LR
-    U([👤 Users]) --> FE[🎨 Web / Mobile<br/>React • Next.js • Flutter]
-    FE --> GW[🛡️ API Gateway<br/>Auth • Rate limits]
+    U([👤 Users]) --> FE[🎨 Web & Mobile<br/>React • Next.js • Flutter]
+    FE --> GW[🛡️ Gateway<br/>SSO • JWT • RBAC]
     GW --> API[⚙️ Services<br/>Node.js • .NET • Python]
     API --> DB[(🐘 PostgreSQL<br/>Row-Level Security)]
-    API --> C[(⚡ Redis)]
-    API --> Q[[📨 Service Bus]]
-    Q --> W[🔁 Workers<br/>Automation jobs]
+    API --> CACHE[(⚡ Redis)]
+    API --> BUS[[📨 Service Bus]]
+    BUS --> AUTO[🔁 Automation Workers]
 
-    subgraph AI[🤖 AI layer]
-      RAG[RAG pipeline] --> VS[(🔎 Vector search)]
-      RAG --> LLM[🧠 LLM]
+    subgraph AI [🤖 AI Layer]
+      RAG[RAG Pipeline] --> VEC[(🔎 Vector Search)]
+      RAG --> LLM[🧠 LLM / Agents]
     end
     API --> RAG
 
-    subgraph OPS[☸️ GitOps on Azure]
-      GH[GitHub / Azure DevOps] --> CI[CI: build • test • scan]
+    subgraph GITOPS [☸️ GitOps on Azure]
+      GIT[📂 Git] --> CI[🧪 CI: Build • Test • Scan]
       CI --> ACR[(📦 ACR)]
-      CI --> HELM[⛵ Helm charts]
+      CI --> HELM[⛵ Helm]
       HELM --> ARGO[🐙 Argo CD]
-      ARGO --> AKS[☸️ AKS cluster]
+      ARGO --> AKS[☸️ AKS]
     end
     AKS -. runs .-> API
-    AKS -. runs .-> W
-    KV[🔐 Key Vault] -.-> API
-    MON[📈 Prometheus • Grafana • App Insights] -.-> AKS
+    AKS -. runs .-> AUTO
+
+    classDef blue fill:#0e7490,stroke:#22d3ee,color:#fff
+    classDef purple fill:#5b21b6,stroke:#a78bfa,color:#fff
+    classDef dark fill:#0f172a,stroke:#22d3ee,color:#fff
+    class FE,GW,API blue
+    class RAG,VEC,LLM purple
+    class GIT,CI,ACR,HELM,ARGO,AKS dark
 ```
 
-| Layer | What I focus on |
-|---|---|
-| 🎨 **Experience** | Fast, accessible UI with realtime updates |
-| 🛡️ **Security** | JWT and SSO (Entra ID), role-based access, tenant isolation, secrets in Key Vault |
-| 🤖 **AI** | RAG over private data, grounded answers, chatbots that never hit a dead end |
-| ☸️ **Delivery** | Git is the source of truth: Helm charts, Argo CD sync, zero-downtime rollouts |
-| 📈 **Operations** | Metrics, logs and alerts from day one |
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
----
-
-## 🚀 What I build
-
-| | |
-|---|---|
-| 🤖 **AI chatbots & RAG** | Assistants that answer from documents and databases, with sources, guardrails and tool calling |
-| ☸️ **Cloud platforms** | Kubernetes on Azure with GitOps, autoscaling and observability |
-| 🔐 **Auth & access** | SSO, OTP, phone sign-in, roles and permissions, multi-tenant data safety |
-| ⚡ **Realtime apps** | Live dashboards, chat and notifications over WebSockets |
-| ⚙️ **Automation** | Event-driven workflows that connect apps and remove manual steps |
-| 📱 **Cross-platform apps** | One Flutter codebase for Android, iOS and web |
-
----
-
-## 📊 GitHub stats
+<!-- ═══════════════════════ STATS ═══════════════════════ -->
+## 📊 GitHub Pulse
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sameerx07&theme=tokyonight" width="100%" />
 </p>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sameerx07&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sameerx07&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sameerx07&theme=tokyonight" height="165" />
 </p>
-
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://streak-stats.demolab.com?user=sameerx07&theme=tokyonight&hide_border=true&ring=22D3EE&fire=DB2777&currStreakLabel=22D3EE" />
 </p>
-
-<!-- Snake eating your contributions (needs the workflow below) -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
-  </picture>
+  <img src="https://ghchart.rshah.org/06b6d4/sameerx07" width="100%" alt="contributions" />
 </p>
 
----
-
-## 🌍 Let's connect
+<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
+## 🤝 Let's Build Something Remarkable
 
 <p align="center">
   <a href="mailto:sameersam.s199@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/muhammad-sameer-9767921b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://sameerdev.online/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://sameerdev.online/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://github.com/sameerx07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>"Ship it clean, ship it secure, ship it smart."</i></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Open+to+exciting+projects+and+collaborations+%F0%9F%9A%80;Thanks+for+visiting!+%E2%AD%90" />
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:06b6d4,100:0f172a&height=130&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:db2777,35:7c3aed,70:0e7490,100:0f172a&height=140&section=footer&animation=twinkling" width="100%"/>
 </p>
